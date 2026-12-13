@@ -2,7 +2,7 @@ from pathlib import Path
 
 SETUP = "Your good shirt is on the radiator;"
 PUNCHLINE = "I ironed it badly, but with great confidence."
-NOTE = SETUP + " " + PUNCHLINE
+NOTE = " ".join((SETUP, PUNCHLINE))
 
 
 def main() -> None:
